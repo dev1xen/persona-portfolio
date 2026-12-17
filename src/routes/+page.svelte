@@ -121,12 +121,7 @@
 
 		<!-- Left Title -->
 		
-		<div class="relative z-10 mt-2">
-			<h1 class="-rotate-6 text-4xl leading-none font-black tracking-tight text-white drop-shadow-[0_4px_12px_rgba(0,0,0,0.6)] md:text-6xl">
-				viraj's<br />
-				<span class="text-cyan-300">persona</span>
-			</h1>
-		</div>
+		<div class="relative z-10"></div>
 
 		<!-- Right Angled Mouse Menu -->
 		<div class="relative z-10 my-auto flex justify-end pr-2 md:pr-12">
